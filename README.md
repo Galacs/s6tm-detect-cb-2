@@ -1,5 +1,7 @@
 # S6TM Detect Carrier 2
 
+*Rev 1: 2026-09-13 - 2026-09-27 | Rev 2: 2026-11-16 - 2026-11-16*
+
 Carrier board 2 for the detect series with LTE, TFT display, ToF and environmental sensors
 
 ## IC List
@@ -17,6 +19,11 @@ Carrier board 2 for the detect series with LTE, TFT display, ToF and environment
 - 5x SN74LV1T125 (SIM level shifters)
 - TPD3F303 (SIM ESD protection)
 - WS2812B (RGB addressable led)
+
+## Related repositories
+
+- [Galacs/s6tm-detect-cb-1](https://github.com/Galacs/s6tm-detect-cb-1) (S6TM detect board)
+- [Galacs/s6tm-detect-air-1](https://github.com/Galacs/s6tm-detect-air-1) (S6TM detect board)
 
 ## Top preview
 
